@@ -1,0 +1,290 @@
+about:
+  description: "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly."
+  license: Apache-2.0
+  homepage: https://weavon.org
+  head: 1346077
+  archived: false
+  latestVersion: "v0.3.2"
+  latestRelease: "v0.3.2"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T07:03:50Z
+timeline:
+  created: 2026-11-09
+  lastCommit: 2026-12-25
+  lastVersion: 2026-12-22
+  lastRelease: 2026-12-22
+  lastPrerelease: 
+popularity:
+  star: 1420
+  watcher: 3
+  fork: 49
+  release: 5
+  contributor: 9
+  pullRequest: 545
+  issue: 61
+language:
+  Rust: 48605351
+  Python: 6945061
+  HTML: 1965615
+  TeX: 1197047
+  C: 1048039
+  JavaScript: 578274
+  Lua: 287165
+  CSS: 128487
+  Shell: 79107
+  Vim Script: 40631
+  PowerShell: 27132
+  RenderScript: 19958
+  Typst: 13802
+  BitBake: 7317
+  Pascal: 4844
+  Dockerfile: 4577
+  Ruby: 3431
+  Roff: 2951
+  Mermaid: 2832
+  Nix: 2172
+  PLpgSQL: 1759
+  Rich Text Format: 645
+  TSQL: 467
+  PHP: 298
+  Linker Script: 91
+  BBCode: 7
+totalBytes: 60967060
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 5
+    mergedPR: 466
+    openPR: 9
+    closedIssue: 57
+    openIssue: 4
+    commit: 4248
+  last60d:
+    since: 2026-10-26
+    release: 5
+    mergedPR: 466
+    openPR: 9
+    closedIssue: 57
+    openIssue: 4
+    commit: 4248
+  last90d:
+    since: 2026-09-26
+    release: 5
+    mergedPR: 466
+    openPR: 9
+    closedIssue: 57
+    openIssue: 4
+    commit: 4248
+  last180d:
+    since: 2026-06-28
+    release: 5
+    mergedPR: 466
+    openPR: 9
+    closedIssue: 57
+    openIssue: 4
+    commit: 4248
+  last360d:
+    since: 2025-12-30
+    release: 5
+    mergedPR: 466
+    openPR: 9
+    closedIssue: 57
+    openIssue: 4
+    commit: 4248
+  last720d:
+    since: 2025-01-04
+    release: 5
+    mergedPR: 466
+    openPR: 9
+    closedIssue: 57
+    openIssue: 4
+    commit: 4689
+total:
+  release: 5
+  mergedPR: 466
+  openPR: 9
+  closedIssue: 57
+  openIssue: 4
+  commit: 4689
+---
+path: /home/runner/.x-repo/github.com/weavon/weavon
+collectedAt: 2026-12-25T07:04:14Z
+loc:
+  Rust:
+    code: 1286008
+    comments: 10774
+    blanks: 75098
+    files: 3515
+  Json:
+    code: 900187
+    comments: 0
+    blanks: 0
+    files: 377
+  Toml:
+    code: 180941
+    comments: 494
+    blanks: 34509
+    files: 431
+  Python:
+    code: 125939
+    comments: 1484
+    blanks: 18793
+    files: 520
+  Tex:
+    code: 33848
+    comments: 267
+    blanks: 6107
+    files: 63
+  Html:
+    code: 29028
+    comments: 18
+    blanks: 65
+    files: 39
+  C:
+    code: 21067
+    comments: 4455
+    blanks: 3706
+    files: 45
+  JavaScript:
+    code: 14511
+    comments: 596
+    blanks: 1283
+    files: 49
+  Lua:
+    code: 6172
+    comments: 343
+    blanks: 479
+    files: 49
+  CHeader:
+    code: 3004
+    comments: 1971
+    blanks: 1563
+    files: 36
+  Sh:
+    code: 2104
+    comments: 148
+    blanks: 162
+    files: 17
+  Css:
+    code: 1829
+    comments: 51
+    blanks: 63
+    files: 4
+  TypeScript:
+    code: 1439
+    comments: 799
+    blanks: 211
+    files: 9
+  Xml:
+    code: 1259
+    comments: 40
+    blanks: 73
+    files: 23
+  VimScript:
+    code: 1127
+    comments: 0
+    blanks: 89
+    files: 3
+  Yaml:
+    code: 786
+    comments: 20
+    blanks: 13
+    files: 20
+  PowerShell:
+    code: 518
+    comments: 28
+    blanks: 48
+    files: 2
+  Bitbake:
+    code: 232
+    comments: 0
+    blanks: 11
+    files: 5
+  ModuleDef:
+    code: 192
+    comments: 0
+    blanks: 16
+    files: 1
+  Sql:
+    code: 160
+    comments: 4
+    blanks: 26
+    files: 6
+  Graphql:
+    code: 110
+    comments: 0
+    blanks: 26
+    files: 2
+  Protobuf:
+    code: 108
+    comments: 12
+    blanks: 28
+    files: 4
+  Ruby:
+    code: 78
+    comments: 4
+    blanks: 9
+    files: 2
+  Dockerfile:
+    code: 67
+    comments: 27
+    blanks: 5
+    files: 1
+  Nix:
+    code: 67
+    comments: 9
+    blanks: 1
+    files: 1
+  ReStructuredText:
+    code: 64
+    comments: 0
+    blanks: 8
+    files: 1
+  AsciiDoc:
+    code: 38
+    comments: 0
+    blanks: 5
+    files: 1
+  Svg:
+    code: 30
+    comments: 0
+    blanks: 0
+    files: 12
+  Org:
+    code: 29
+    comments: 0
+    blanks: 6
+    files: 1
+  Ini:
+    code: 24
+    comments: 0
+    blanks: 0
+    files: 1
+  SRecode:
+    code: 11
+    comments: 0
+    blanks: 2
+    files: 1
+  Autoconf:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 45013
+    blanks: 14799
+    files: 299
+  Text:
+    code: 0
+    comments: 166239
+    blanks: 6643
+    files: 329
+total:
+  code: 2614827
+  comments: 284300
+  blanks: 166688
+  files: 5870
+---
+
+---
