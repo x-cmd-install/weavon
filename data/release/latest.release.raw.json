@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1769,
       "digest": "sha256:013dd43d547d8b094146a389ff27988524e7ea37dbfccd88024318d1209871a7",
-      "download_count": 44,
+      "download_count": 53,
       "created_at": "2026-12-22T03:12:26Z",
       "updated_at": "2026-12-22T03:12:26Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/SHA256SUMS.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 63940121,
       "digest": "sha256:0a0a8ae1ab9241de76e3ce066c791f4caa208087c3377a9b9f52ba69d8f359b3",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T03:12:26Z",
       "updated_at": "2026-12-22T03:12:29Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-c-v0.3.2-aarch64-apple-darwin.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 110,
       "digest": "sha256:09a348e6f167087219d8ca9d4f5707d6f359e3b548d468c776279ce0ef85882c",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-22T03:12:26Z",
       "updated_at": "2026-12-22T03:12:27Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-c-v0.3.2-aarch64-apple-darwin.tar.gz.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 66341288,
       "digest": "sha256:6eb8b996380e98fa121bc58ed851141df4101bcb29154c78b8fa3e0b237bea0a",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-22T03:12:26Z",
       "updated_at": "2026-12-22T03:12:30Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-c-v0.3.2-aarch64-unknown-linux-gnu.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 7704283,
       "digest": "sha256:cc66c21f9431f33ce0a15cdebc4d9b187077bd6640cdf2e3e5d2fb29223b8283",
-      "download_count": 37,
+      "download_count": 42,
       "created_at": "2026-12-22T03:12:27Z",
       "updated_at": "2026-12-22T03:12:28Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-c-v0.3.2-x86_64-pc-windows-msvc.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 65169531,
       "digest": "sha256:daac31296edb4e0d1f55c5daf9910df8a77e83eea9a0b6cf90c41259f2ed004f",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-22T03:12:29Z",
       "updated_at": "2026-12-22T03:12:31Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-c-v0.3.2-x86_64-unknown-linux-gnu.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 7669099,
       "digest": "sha256:17165ec79c0a1af85f15673a01d5303f0ed7dfdf8464b162e012b5106c00167c",
-      "download_count": 107,
+      "download_count": 118,
       "created_at": "2026-12-22T03:12:30Z",
       "updated_at": "2026-12-22T03:12:31Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-aarch64-apple-darwin.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 108,
       "digest": "sha256:fe11303cde24616b088608368ac98dd6054a49ee5bebb856d876e67e59377829",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-22T03:12:30Z",
       "updated_at": "2026-12-22T03:12:30Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-aarch64-apple-darwin.tar.gz.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 7981083,
       "digest": "sha256:6d798cc2793da64becfea83db407d26dc96d3be8cc183cbe0f687f245d85a8da",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-12-22T03:12:31Z",
       "updated_at": "2026-12-22T03:12:32Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-aarch64-unknown-linux-gnu.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 8762020,
       "digest": "sha256:92f5db52bcf80481eea0c924f81c9cc408882e97c93b972f79776dee196345d9",
-      "download_count": 178,
+      "download_count": 236,
       "created_at": "2026-12-22T03:12:33Z",
       "updated_at": "2026-12-22T03:12:34Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-x86_64-pc-windows-msvc.zip"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:f09fe680a1c0d9d66f86366c6aa9c5bd6b1ae08dc62b0e701237340585cfd782",
-      "download_count": 25,
+      "download_count": 33,
       "created_at": "2026-12-22T03:12:33Z",
       "updated_at": "2026-12-22T03:12:34Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-x86_64-pc-windows-msvc.zip.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 7510798,
       "digest": "sha256:b8364ee59a7bd5e60d350ad64eaa9cd99f74d7fd6dc2f3933b02b8b6b2724af6",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T03:12:34Z",
       "updated_at": "2026-12-22T03:12:35Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-x86_64-unknown-linux-gnu.rpm"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 8689673,
       "digest": "sha256:848363283791c439af92ecd895d13e401e6d53badca9bec8fd862354977c728b",
-      "download_count": 102,
+      "download_count": 118,
       "created_at": "2026-12-22T03:12:35Z",
       "updated_at": "2026-12-22T03:12:36Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-x86_64-unknown-linux-gnu.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:78981320d380a1e957bbc19b00c9b5abf7c728e4efc21fcf956a5e6e218b7bb3",
-      "download_count": 30,
+      "download_count": 36,
       "created_at": "2026-12-22T03:12:35Z",
       "updated_at": "2026-12-22T03:12:35Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-x86_64-unknown-linux-gnu.tar.gz.sha256"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 8826082,
       "digest": "sha256:1db0a79b96d2ab790ada0da27828a60b2ccc39a1c17a72fe0504c217853e1a8c",
-      "download_count": 50,
+      "download_count": 58,
       "created_at": "2026-12-22T03:12:35Z",
       "updated_at": "2026-12-22T03:12:36Z",
       "browser_download_url": "https://github.com/weavon/weavon/releases/download/v0.3.2/weavon-v0.3.2-x86_64-unknown-linux-musl.tar.gz"
