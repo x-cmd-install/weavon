@@ -14,14 +14,14 @@ x install weavon
 
 ## Code insight
 
-Total: **2,996,794** lines of code across **6080** files in the top 5 languages.
+Total: **3,003,893** lines of code across **6097** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,650,249 | 11,012 | 93,661 | 4647 |
-| Json | 906,945 | 0 | 0 | 402 |
-| Toml | 184,607 | 499 | 34,938 | 484 |
-| Python | 137,512 | 1,464 | 19,958 | 540 |
+| Rust | 1,656,189 | 10,967 | 94,097 | 4662 |
+| Json | 906,974 | 0 | 0 | 402 |
+| Toml | 184,620 | 499 | 34,941 | 484 |
+| Python | 138,445 | 1,474 | 20,063 | 542 |
 | Tex | 30,207 | 0 | 5,952 | 7 |
 
 ## Source
@@ -33,27 +33,27 @@ Total: **2,996,794** lines of code across **6080** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.3.3` (2026-12-27)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 - **Assets in release**: 33
 
 ## Popularity
 
-- **Stars**: 1,452 · **Forks**: 53 · **Open issues**: 75 · **Contributors**: 11
+- **Stars**: 1,455 · **Forks**: 53 · **Open issues**: 75 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 541 · **Open PRs**: 11 · **Closed issues**: 74 · **Open issues**: 1 · **Commits**: 5575
+- **Releases**: 6 · **Merged PRs**: 548 · **Open PRs**: 10 · **Closed issues**: 75 · **Open issues**: 0 · **Commits**: 5582
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 6 | 541 | 11 | 74 | 1 | 5065 |
-| last60d | 2026-11-02 | 6 | 541 | 11 | 74 | 1 | 5075 |
-| 90d | 2026-10-03 | 6 | 541 | 11 | 74 | 1 | 5075 |
-| last180d | 2026-07-05 | 6 | 541 | 11 | 74 | 1 | 5075 |
-| 360d | 2026-01-06 | 6 | 541 | 11 | 74 | 1 | 5075 |
-| last720d | 2025-01-11 | 6 | 541 | 11 | 74 | 1 | 5575 |
+| 30d | 2026-12-03 | 5 | 548 | 10 | 75 | 0 | 5072 |
+| last60d | 2026-11-03 | 6 | 548 | 10 | 75 | 0 | 5082 |
+| 90d | 2026-10-04 | 6 | 548 | 10 | 75 | 0 | 5082 |
+| last180d | 2026-07-06 | 6 | 548 | 10 | 75 | 0 | 5082 |
+| 360d | 2026-01-07 | 6 | 548 | 10 | 75 | 0 | 5082 |
+| last720d | 2025-01-12 | 6 | 548 | 10 | 75 | 0 | 5582 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for weavon lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:44:27Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:22:20Z._
